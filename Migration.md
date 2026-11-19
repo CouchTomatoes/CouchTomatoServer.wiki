@@ -16,7 +16,8 @@ What carries over safely is your **settings** and your **movie library on disk**
 2. Install CouchTomato (see [Installation](Installation.md)) with a **new, empty** data directory, e.g.
    `~/.couchtomato`.
 3. Copy only `settings.conf` from the old data directory into the new one, before CouchTomato's first
-   start. Downloaders, providers, renamer folders and quality settings come with it.
+   start. Downloaders, providers and renamer folders come with it; quality profiles live in the database,
+   so they start at the defaults.
    ```sh
    mkdir -p ~/.couchtomato && cp /path/to/couchpotato/data/settings.conf ~/.couchtomato/
    python3 CouchPotato.py --data_dir ~/.couchtomato
