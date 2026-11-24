@@ -10,6 +10,8 @@ overview, supported providers/downloaders, and screenshots.
   packaged release or from source
 - **[Migration](Migration.md)** — moving from upstream CouchPotato, or upgrading between CouchTomato
   versions
+- **[Screens](Screens.md)** — every page of the new interface (design preview), in light, dark and
+  phone views
 - **[FAQ / Troubleshooting](FAQ.md)** — known issues, dead external services, and common questions
 - **[Architecture & Porting Status](Architecture-Overview.md)** — what's been ported to Python 3 so
   far, what's left, and where to find the detailed history
